@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request Free Model — Indonesian Free Model (IFM)</title>
+<meta name="description" content="Kirim request model Roblox gratis ke tim Indonesian Free Model. Isi detail kebutuhanmu dan kami akan meninjaunya secepat mungkin.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230a0d12%22/><text x=%2250%22 y=%2266%22 font-size=%2254%22 text-anchor=%22middle%22 fill=%22%23f0a94e%22 font-family=%22monospace%22>I</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-field" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">IFM</span>
+      <span class="logo-sub">Indonesian Free Model <span>· Roblox Asset Studio</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="index.html#categories" class="nav-link">Kategori</a>
+      <a href="index.html#cara-kerja" class="nav-link">Cara Kerja</a>
+      <a href="request.html" class="nav-link nav-cta active">Request Model</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="container page-head">
+    <span class="eyebrow">Form_Request // New</span>
+    <h1>Request Free Model</h1>
+    <p>Isi detail di bawah ini selengkap mungkin. Semakin jelas deskripsimu, semakin mudah tim kami memahami dan mengerjakan model yang kamu butuhkan.</p>
+  </div>
+
+  <div class="container form-layout">
+
+    <!-- Aside: progress / info -->
+    <aside class="form-aside">
+      <div class="aside-title">Isi Form</div>
+      <div class="aside-step is-active">
+        <span class="dot"></span>
+        <span>Identitas &amp; kontak</span>
+      </div>
+      <div class="aside-step is-active">
+        <span class="dot"></span>
+        <span>Detail model</span>
+      </div>
+      <div class="aside-step is-active">
+        <span class="dot"></span>
+        <span>Kirim ke tim IFM</span>
+      </div>
+      <p class="aside-note">
+        Setelah dikirim, request akan langsung tercatat di email tim IFM. Pastikan Discord username kamu benar agar mudah dihubungi.
+      </p>
+    </aside>
+
+    <!-- Form panel -->
+    <section class="form-panel bracket">
+      <i class="corner corner-tl"></i><i class="corner corner-tr"></i>
+      <i class="corner corner-bl"></i><i class="corner corner-br"></i>
+
+      <div class="form-alert" id="formAlert" role="alert">
+        <span>⚠</span>
+        <span id="formAlertText">Mohon lengkapi semua field wajib sebelum mengirim request.</span>
+      </div>
+
+      <form id="requestForm" action="https://formsubmit.co/stokwildanstore98@gmail.com" method="POST" novalidate>
+
+        <!-- FormSubmit configuration (hidden fields) -->
+        <input type="hidden" name="_subject" value="Request Model Baru — Indonesian Free Model">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" id="nextField" value="success.html">
+        <!-- Honeypot anti-spam field, must stay hidden and empty -->
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div class="form-group-title">Identitas &amp; Kontak</div>
+
+        <div class="field" data-field="roblox_username">
+          <label class="field-label" for="roblox_username">
+            <span>Roblox Username <span class="req">*</span></span>
+          </label>
+          <input class="input" type="text" id="roblox_username" name="roblox_username" placeholder="cth. builderjaya123" autocomplete="off">
+          <p class="error-msg">Roblox username wajib diisi.</p>
+        </div>
+
+        <div class="field" data-field="discord_username">
+          <label class="field-label" for="discord_username">
+            <span>Discord Username <span class="req">*</span></span>
+          </label>
+          <input class="input" type="text" id="discord_username" name="discord_username" placeholder="cth. jaya.dev" autocomplete="off">
+          <p class="field-hint">Digunakan tim kami untuk mengirim hasil model dan diskusi revisi.</p>
+          <p class="error-msg">Discord username wajib diisi.</p>
+        </div>
+
+        <div class="field" data-field="email">
+          <label class="field-label" for="email">
+            <span>Email</span>
+            <span class="opt-tag">Opsional</span>
+          </label>
+          <input class="input" type="email" id="email" name="email" placeholder="[email protected]" autocomplete="off">
+          <p class="error-msg">Format email tidak valid.</p>
+        </div>
+
+        <div class="form-group-title">Detail Model</div>
+
+        <div class="field" data-field="model_name">
+          <label class="field-label" for="model_name">
+            <span>Nama Model <span class="req">*</span></span>
+          </label>
+          <input class="input" type="text" id="model_name" name="model_name" placeholder="cth. Motor Sport Retro" autocomplete="off">
+          <p class="error-msg">Nama model wajib diisi.</p>
+        </div>
+
+        <div class="field" data-field="category">
+          <label class="field-label" for="category">
+            <span>Kategori Model <span class="req">*</span></span>
+          </label>
+          <select class="select" id="category" name="category">
+            <option value="" disabled selected>Pilih kategori</option>
+            <option value="Kendaraan">Kendaraan</option>
+            <option value="Bangunan & Interior">Bangunan &amp; Interior</option>
+            <option value="Karakter & Rig">Karakter &amp; Rig</option>
+            <option value="Senjata & Tools">Senjata &amp; Tools</option>
+            <option value="Map / Environment">Map / Environment</option>
+            <option value="UI & Ikon">UI &amp; Ikon</option>
+            <option value="Script & Sistem">Script &amp; Sistem</option>
+            <option value="Aksesoris & Wearable">Aksesoris &amp; Wearable</option>
+            <option value="Lainnya">Lainnya</option>
+          </select>
+          <p class="error-msg">Pilih kategori model terlebih dahulu.</p>
+        </div>
+
+        <div class="field" data-field="description">
+          <label class="field-label" for="description">
+            <span>Deskripsi Request <span class="req">*</span></span>
+          </label>
+          <textarea class="textarea" id="description" name="description" placeholder="Jelaskan bentuk, ukuran, gaya visual, warna, dan detail lain dari model yang kamu butuhkan..."></textarea>
+          <p class="field-hint">Minimal 20 karakter. Semakin detail, semakin akurat hasilnya.</p>
+          <p class="error-msg">Deskripsi minimal 20 karakter.</p>
+        </div>
+
+        <div class="field" data-field="reference_link">
+          <label class="field-label" for="reference_link">
+            <span>Link Referensi</span>
+            <span class="opt-tag">Opsional</span>
+          </label>
+          <input class="input" type="url" id="reference_link" name="reference_link" placeholder="https://... (gambar, video, atau contoh model)">
+          <p class="error-msg">Format link tidak valid.</p>
+        </div>
+
+        <div class="form-footer">
+          <p class="form-disclaimer">Dengan mengirim form ini, kamu setuju request-mu akan ditinjau oleh tim IFM secara manual dan tidak ada jaminan waktu pengerjaan.</p>
+          <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+            <span class="spinner"></span>
+            <span class="btn-label">Kirim Request</span>
+          </button>
+        </div>
+
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">IFM</span>
+        <p>Indonesian Free Model adalah inisiatif komunitas untuk membantu developer Roblox Indonesia mendapatkan aset 3D berkualitas, tanpa biaya.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#categories">Kategori</a>
+          <a href="index.html#cara-kerja">Cara Kerja</a>
+        </div>
+        <div class="footer-col">
+          <h4>Mulai</h4>
+          <a href="request.html">Request Model</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-meta">© 2026 Indonesian Free Model (IFM). Dibuat untuk komunitas developer Roblox Indonesia.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
